@@ -1,0 +1,47 @@
+body {
+  font-family: Arial;
+  padding: 0;
+  margin: 0;
+  background: #f7f7f7;
+}
+
+header {
+  background: #ff4b5c;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.home, .form-section, .confirm {
+  text-align: center;
+  margin-top: 50px;
+}
+
+form {
+  width: 300px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, select {
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #ff4b5c;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.details {
+  margin-top: 20px;
+}
+

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Now</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header>
+    <h1>Book Your Appointment</h1>
+  </header>
+
+  <section class="form-section">
+    <form id="bookingForm">
+
+      <label>Choose Service</label>
+      <select id="service">
+        <option value="Room Booking">Room Booking</option>
+        <option value="Appointment">Appointment</option>
+        <option value="Salon Service">Salon Service</option>
+      </select>
+
+      <label>Select Date</label>
+      <input type="date" id="date" required />
+
+      <label>Select Time</label>
+      <input type="time" id="time" required />
+
+      <label>Your Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required />
+
+      <label>Phone Number</label>
+      <input type="text" id="phone" placeholder="Enter phone number" required />
+
+      <button type="submit" class="btn">Confirm Booking</button>
+
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

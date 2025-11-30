@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Confirmed</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="confirm">
+    <h1>Booking Successful 🎉</h1>
+
+    <div class="details" id="details"></div>
+
+    <a href="index.html" class="btn">Back to Home</a>
+  </section>
+
+  <script>
+    const data = JSON.parse(localStorage.getItem("bookingInfo"));
+    document.getElementById("details").innerHTML = `
+      <p><strong>Service:</strong> ${data.service}</p>
+      <p><strong>Date:</strong> ${data.date}</p>
+      <p><strong>Time:</strong> ${data.time}</p>
+      <p><strong>Name:</strong> ${data.name}</p>
+      <p><strong>Phone:</strong> ${data.phone}</p>
+    `;
+  </script>
+
+</body>
+</html>
